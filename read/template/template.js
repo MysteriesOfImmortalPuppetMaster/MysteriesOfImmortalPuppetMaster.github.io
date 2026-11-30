@@ -437,3 +437,10 @@ let MOON_SVG =
 
 let SUN_SVG =
     `<svg fill="#000000" viewBox="0 0 24 24" id="sun" xmlns="http://www.w3.org/2000/svg" class="icon multi-color"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><title style="stroke-width: 2;">sun</title><circle id="primary-fill" cx="12" cy="12" r="4" style="fill: #000000; stroke-width: 2;"></circle><path id="secondary-stroke" d="M12,3V4M5.64,5.64l.7.7M3,12H4m1.64,6.36.7-.7M12,21V20m6.36-1.64-.7-.7M21,12H20M18.36,5.64l-.7.7" style="fill: none; stroke: #3b8ccb; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2;"></path></g></svg>`;
+
+// Seasonal theme (christmas.js decides itself whether it is in season).
+(function () {
+    var s = document.createElement('script');
+    s.src = new URL('../../christmas.js', document.currentScript.src).href;
+    document.body.appendChild(s);
+})();

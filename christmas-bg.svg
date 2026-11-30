@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500">
+<!-- Seasonal background for chapter pages (used by christmas.js): layered snowy hills,
+     pines, a moon and a few stars. Hand-built vector shapes; detail sits at the far left
+     and right because the middle is covered by the text column. -->
+<defs>
+  <radialGradient id="moonGlow"><stop offset="0" stop-color="#e6eef8" stop-opacity=".35"/><stop offset="1" stop-color="#e6eef8" stop-opacity="0"/></radialGradient>
+</defs>
+<g fill="#dfe8f3"><circle cx="170" cy="130" r="0.9" opacity="0.33"/><circle cx="200" cy="121" r="1.2" opacity="0.54"/><circle cx="1295" cy="189" r="1.3" opacity="0.49"/><circle cx="1396" cy="163" r="1.2" opacity="0.54"/><circle cx="221" cy="53" r="1.4" opacity="0.49"/><circle cx="1224" cy="189" r="1.3" opacity="0.57"/><circle cx="1562" cy="98" r="0.9" opacity="0.32"/><circle cx="1499" cy="165" r="1.3" opacity="0.43"/><circle cx="37" cy="133" r="0.8" opacity="0.54"/><circle cx="1273" cy="65" r="1.1" opacity="0.28"/><circle cx="189" cy="160" r="1.1" opacity="0.53"/><circle cx="123" cy="105" r="1.2" opacity="0.36"/><circle cx="1406" cy="173" r="0.9" opacity="0.30"/><circle cx="1506" cy="153" r="1.2" opacity="0.28"/><circle cx="1205" cy="94" r="1.0" opacity="0.32"/><circle cx="1253" cy="118" r="1.3" opacity="0.43"/><circle cx="403" cy="178" r="1.0" opacity="0.28"/><circle cx="1246" cy="186" r="1.5" opacity="0.53"/><circle cx="1461" cy="174" r="0.7" opacity="0.55"/><circle cx="242" cy="59" r="1.3" opacity="0.26"/><circle cx="178" cy="96" r="1.3" opacity="0.34"/><circle cx="1290" cy="197" r="1.4" opacity="0.30"/><circle cx="71" cy="101" r="1.2" opacity="0.33"/><circle cx="1233" cy="14" r="0.9" opacity="0.29"/><circle cx="280" cy="18" r="1.2" opacity="0.59"/><circle cx="1530" cy="76" r="1.4" opacity="0.28"/></g>
+<circle cx="1360" cy="92" r="95" fill="url(#moonGlow)" opacity=".3"/>
+<circle cx="1360" cy="92" r="30" fill="#e6eef8" opacity=".1"/>
+<!-- far ridge -->
+<path opacity=".05" fill="#c9d8ea" d="M0 250C150 198 300 232 420 214S700 168 860 210S1150 244 1280 200S1500 186 1600 226V500H0Z"/>
+<!-- mid hills + back pines -->
+<g opacity=".08" fill="#cfdcec">
+  <path d="M60.0 260.0L70.6 287.7L49.4 287.7ZM60.0 275.4L75.4 304.4L44.6 304.4ZM60.0 291.5L79.2 321.6L40.8 321.6ZM57.5 321.6h5v14.4h-5ZM118.0 230.0L131.9 266.4L104.1 266.4ZM118.0 250.2L138.2 288.3L97.8 288.3ZM118.0 271.4L143.3 311.0L92.7 311.0ZM115.5 311.0h5v17.0h-5ZM170.0 274.0L179.1 297.8L160.9 297.8ZM170.0 287.2L183.2 312.0L156.8 312.0ZM170.0 301.0L186.5 326.8L153.5 326.8ZM167.5 326.8h5v13.2h-5ZM1390.0 240.0L1401.8 270.9L1378.2 270.9ZM1390.0 257.2L1407.2 289.4L1372.8 289.4ZM1390.0 275.1L1411.5 308.6L1368.5 308.6ZM1387.5 308.6h5v15.4h-5ZM1446.0 268.0L1454.8 291.0L1437.2 291.0ZM1446.0 280.8L1458.8 304.7L1433.2 304.7ZM1446.0 294.1L1462.0 319.0L1430.0 319.0ZM1443.5 319.0h5v13.0h-5ZM1530.0 216.0L1544.5 254.0L1515.5 254.0ZM1530.0 237.1L1551.1 276.8L1508.9 276.8ZM1530.0 259.2L1556.4 300.5L1503.6 300.5ZM1527.5 300.5h5v17.5h-5Z"/>
+  <path d="M0 322C120 284 260 292 380 306S620 342 800 322S1100 288 1250 300S1480 332 1600 300V500H0Z"/>
+</g>
+<!-- near hill + front pines -->
+<g opacity=".11" fill="#d6e2f0">
+  <path d="M250.0 308.0L262.7 341.3L237.3 341.3ZM250.0 326.5L268.5 361.2L231.5 361.2ZM250.0 345.8L273.1 381.9L226.9 381.9ZM247.5 381.9h5v16.1h-5ZM300.0 336.0L309.4 360.6L290.6 360.6ZM300.0 349.6L313.6 375.3L286.4 375.3ZM300.0 363.9L317.1 390.6L282.9 390.6ZM297.5 390.6h5v13.4h-5ZM1270.0 332.0L1280.6 359.7L1259.4 359.7ZM1270.0 347.4L1285.4 376.4L1254.6 376.4ZM1270.0 363.5L1289.2 393.6L1250.8 393.6ZM1267.5 393.6h5v14.4h-5ZM1330.0 296.0L1345.1 335.6L1314.9 335.6ZM1330.0 318.0L1352.0 359.4L1308.0 359.4ZM1330.0 341.0L1357.5 384.0L1302.5 384.0ZM1327.5 384.0h5v18.0h-5ZM1572.0 338.0L1582.0 364.1L1562.0 364.1ZM1572.0 352.5L1586.5 379.8L1557.5 379.8ZM1572.0 367.7L1590.2 396.1L1553.8 396.1ZM1569.5 396.1h5v13.9h-5Z"/>
+  <path d="M0 384C160 352 300 362 450 386S750 422 900 406S1200 370 1350 382S1520 402 1600 392V500H0Z"/>
+</g>
+<!-- front snowbank -->
+<path opacity=".15" fill="#e2ebf6" d="M0 452C200 426 400 440 600 456S1000 472 1200 450S1450 434 1600 448V500H0Z"/>
+</svg>
