@@ -1,11 +1,11 @@
 /*
  * Seasonal Christmas theme.
  *
- * Turns itself on from December 1st through January 1st (visitor's local date)
+ * Turns itself on from November 30th through January 1st (visitor's local date)
  * and off again afterwards, so nothing has to be swapped by hand each year.
  *
  *   Homepage:      Christmas cover, string of lights + snow drift on the banner,
- *                  snowfall over the page, snow on/off button.
+ *                  snowfall over the page.
  *   Chapter pages: string of lights above the header and a quiet snowy-hills
  *                  scene (christmas-bg.svg) behind the text column. No moving
  *                  snow there, so reading is undisturbed. Skipped when the reader
@@ -20,7 +20,8 @@
     // Where this file lives, so assets resolve from both / and /read/N/.
     var SCRIPT_URL = (document.currentScript && document.currentScript.src) || location.href;
 
-    var LAST_JANUARY_DAY = 1;          // season runs Dec 1 .. Jan <this day>
+    var FIRST_NOVEMBER_DAY = 30;       // season runs Nov <this day> ..
+    var LAST_JANUARY_DAY = 1;          //   .. Jan <this day>
     var PREVIEW_KEY = 'xmasPreview';   // sessionStorage: '1' | '0'
 
     // ---- Season gate -------------------------------------------------------
@@ -36,8 +37,10 @@
     }
 
     function inSeason(d) {
-        var m = d.getMonth() + 1;
-        return m === 12 || (m === 1 && d.getDate() <= LAST_JANUARY_DAY);
+        var m = d.getMonth() + 1, day = d.getDate();
+        return m === 12 ||
+            (m === 11 && day >= FIRST_NOVEMBER_DAY) ||
+            (m === 1 && day <= LAST_JANUARY_DAY);
     }
 
     var override = previewOverride();
